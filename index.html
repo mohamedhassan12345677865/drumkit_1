@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Drum Kit</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet">
+</head>
+
+<body>
+
+  <h1 id="title">Drum 🥁 Kit</h1>
+  <div class="set">
+    <button class="w drum">w</button>
+    <button class="a drum">a</button>
+    <button class="s drum">s</button>
+    <button class="d drum">d</button>
+    <button class="j drum">j</button>
+    <button class="k drum">k</button>
+    <button class="l drum">l</button>
+  </div>
+
+
+  <footer>
+    www 🎵 App Brewery 🎵 com
+  </footer>
+
+  <script src="index.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      background: #283149;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    h1 {
+      font-size: 70px;
+      color: #c3dee7;
+      margin-top: 40px;
+    }
+
+    .set {
+      margin-top: 80px;
+    }
+
+    .drum {
+      width: 120px;
+      height: 120px;
+      margin: 10px;
+      border: 8px solid #404B69;
+      border-radius: 15px;
+      font-size: 50px;
+      font-weight: bold;
+      color: #DA0463;
+      background: rgb(166, 174, 175);
+      cursor: pointer;
+    }
+
+    .pressed {
+      opacity: .5;
+      box-shadow: 0 3px 4px rgb(173, 4, 4);
+      transform: scale(.95);
+    }
+  </style>
+
+</body>
+
+</html>
